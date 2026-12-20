@@ -1,33 +1,29 @@
-# 👋 Hi, I'm Abdur Rehman
+# Welcome  👋
 
-### 💻 Computer Science Student | Cybersecurity Enthusiast | Web Developer
+Hi, I'm **Abdur Rehman**, a Computer Science and Cybersecurity student passionate about technology, programming, and web development.
 
-Welcome to my GitHub profile! I'm a BS Cyber Security student at Air University, passionate about programming, web development, networking, and cybersecurity.
+### 🚀 About Me
+- 🎓 BS Cyber Security Student at Air University.
+- 💻 Interested in Web Development & Cybersecurity.
+- 🌐 Learning modern web technologies.
+- 🔐 Exploring Ethical Hacking, Linux & Networking.
+- 🎯 Goal: Become a Professional Web Developer and Cybersecurity Expert.
 
-## 🚀 About Me
-- 🎓 BS Cyber Security Student
-- 💻 Interested in Web Development
-- 🔐 Exploring Cybersecurity & Ethical Hacking
-- 🌐 Learning modern web technologies
-- 🐧 Exploring Linux and Networking
-- 🎯 Building practical projects and improving my skills
-
-## 🛠️ Technologies & Skills
-- HTML | CSS | JavaScript
-- PHP | C++ | Node.js
-- Git & GitHub
+### 🛠️ Skills & Technologies
+- HTML5
+- CSS3
+- JavaScript
+- PHP
+- C++
+- Node.js
 - Linux
-- Networking & Cybersecurity
+- Networking
 
-## 📌 Current Focus
-- Improving Web Development skills
-- Learning Cybersecurity fundamentals
-- Building real-world projects
-- Exploring ethical hacking and Linux
+### 📂 Featured Projects
+Explore my repositories to discover my projects, experiments, and learning journey.
 
-## 🌐 Connect With Me
-- GitHub: [@Abdurrehmang-ithub](https://github.com/Abdurrehmang-ithub)
+### 📫 Connect With Me
+- GitHub: [Abdur Rehman](https://github.com/Abdurrehmang-ithub)
 - Portfolio: https://abdurrehman-portfolio-gamma.vercel.app/
-
 ---
-⭐ *Keep Learning, Keep Building, Keep Growing!*
+⭐ Thanks for visiting my GitHub profile!
